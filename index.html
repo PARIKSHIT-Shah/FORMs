@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX </title>
+</head>
+
+<body>
+    <form>
+        <h1>USER REGISTRATION :</h1>
+
+        <h3>PLEASE FILL THE DETAILS BELOW ... </h3>
+
+        <label for="name"> ENTER THE FIRST NAME :</label>
+        <br />
+
+        <input id="name">
+        <div>
+            <space> <br /></space> <label for="lastname"> ENTER THE LAST NAME :</label>
+            <br />
+
+            <input id="lastname">
+        </div>
+        <br />
+        <br />
+        <label for="age"> ENTER THE AGE ... </label>
+        <input type="number" id="age">
+        <br />
+        <br />
+        <input type="date" id='DOB' name=date>
+        <br />
+        <br />
+
+
+        <label for="email"> ENTER THE EMAIL ID ... </label>
+        <input type="email" id="email">
+        <br />
+        <br />
+        <label for="password"> ENTER THE PASSWORD ... </label>
+        <input type="password" id="password">
+        <br />
+        <br />
+        <label for='phone'> ENTER THE PHONE NUMBER .. </label>
+        <input type="number" id='phone' name="phone">
+        <br />
+        <br />
+
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br />
+        <br />
+        <input type="checkbox" id="ENGISH" name="language" value="engish">
+        <label for="ENGISH">ENGLISH</label>
+        <input type="checkbox" id="HINDI" name="language" value="hindi">
+        <label for="HINDI">HINDI</label>
+        <input type='checkbox' id='BENGALI' name="language" value="bengali">
+        <label for='BENGALI'>BENGALI</label>
+        <br />
+        <br />
+        <label for='select'>choose one of them :</label>
+        <select id='select' name='select'>
+            <option value='option1'>veg</option>
+            <option value='option2'>non-veg</option>
+            <option value='option3'>both</option>
+        </select>
+        <br />
+        <br />
+        <h4> DESCRIBE YOURSELF IN FEW WORDS ... </h4>
+        <textarea id="address" name="address" rows="10" cols="50" placeholder="DESCRIBE YOURSELF">
+        </textarea>
+        <br />
+        <br />
+
+        <label for="fileselect"> UPLOAD FILE </label>
+        <input type="file" id="fileselect" name="fileselect">
+        <div1>
+
+            <label for='term'>i agree to the terms and conditions</label>
+            <input type="checkbox" id='term' name="term" value="agree">
+        </div1>
+        </br />
+        <br />
+        <input type='submit' value='REGISTER' </form>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f0f0f0;
+            }
+
+            form {
+                background-color: #fff;
+                padding: 20px;
+                border-radius: 5px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+
+            h1 {
+                color: #333;
+                text-align: center;
+
+            }
+
+            h3 {
+                color: #666;
+                text-align: center;
+            }
+
+
+            input[type="text"],
+            input[type="email"],
+            input[type="password"],
+            input[type="number"],
+            input[type="date"] {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 10px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            input[type="radio"],
+            input[type="checkbox"] {
+                margin-right: 5px;
+            }
+
+            div1 {
+                margin-top: 10px;
+                size: 5vw;
+            }
+
+
+
+            select {
+                width: 100%;
+                padding: 10px;
+                margin-bottom: 10px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+
+            input[type="submit"] {
+                background-color: #007bff;
+                color: #fff;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        </style>
+
+</body>
+
+</html>
